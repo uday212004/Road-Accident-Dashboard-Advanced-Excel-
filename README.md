@@ -4,8 +4,8 @@ Interactive Road Accident Analysis Dashboard using Advanced Excel
 Due to Excel size limitations, the dashboard file is hosted externally 
 Dashboard File (Download): https://docs.google.com/spreadsheets/d/1OUj_YguF8L8jNOoTwIoCDTPcrsjr0Nrn/edit?usp=drive_link&ouid=116537636442943502937&rtpof=true&sd=true
 
-If you want to view it please visit my linkedIn - https://www.linkedin.com/in/deshmukh-ud/
-
+Project LinkedIn Link : https://www.linkedin.com/feed/update/urn:li:activity:7412068736284753920/
+LinkedIn: https://www.linkedin.com/in/deshmukh-ud/
 ## 📌 Project Overview
 This project presents an interactive **Road Accident Dashboard** built using **Advanced Excel** to analyze accident casualties across multiple dimensions such as severity, vehicle type, road type, surface condition, lighting, and location.
 
